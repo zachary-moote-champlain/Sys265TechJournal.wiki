@@ -1,7 +1,6 @@
 # Issues:
 ## The main issue I had was getting web01-zachary to accept snmpwalk commands from nmon02-zachary.
-## The solution was quite simple in the end; A case of wrong spelling, where I misread the "1" in the config as an "l" which caused the config to be 
-## invalid.
+## The solution was quite simple in the end; A case of wrong spelling, where I misread the "1" in the config as an "l" which caused the config to be invalid.
 ## Other than this, attempts to use the Invoke-Command command within PowerShell to initiate a remote connection to ad01-zachary failed.
 ## Reflecting back on it now, I remember you have to initiate a session before invoking a command - something I had only learned this past June.
 ## The workaround was to access the PowerShell prompt directly on the machine and initiate the Set-NetFirewallRule command.
