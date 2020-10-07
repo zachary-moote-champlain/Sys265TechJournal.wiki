@@ -19,10 +19,18 @@ Deliverable 4:
 
 
 Deliverable 5:
+
+
 ![dockerlab_deliverable5_moote](https://user-images.githubusercontent.com/55714414/95394698-09c1a100-08cb-11eb-9f9a-884250ad5887.png)
 
+
+
 Deliverable 6:
+
+
 ![dockerlab_deliverable6_moote](https://user-images.githubusercontent.com/55714414/95394700-09c1a100-08cb-11eb-9032-2fe06914caf0.png)
+
+
 
 Deliverable 7 (Explaination):
 ![dockerlab_deliverable7b_moote](https://user-images.githubusercontent.com/55714414/95394974-910f1480-08cb-11eb-9412-2b3fcf51cda3.png)
