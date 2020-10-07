@@ -5,10 +5,18 @@ Deliverable 2:
 ![dockerlab_deliverable2_moote](https://user-images.githubusercontent.com/55714414/95394694-09290a80-08cb-11eb-91b1-8cfb50278e97.png)
 
 Deliverable 3:
+
+
 ![dockerlab_deliverable3_moote](https://user-images.githubusercontent.com/55714414/95394695-09c1a100-08cb-11eb-94b5-30e3f662eee8.png)
 
+
+
 Deliverable 4:
+
+
 ![dockerlab_deliverable4_moote](https://user-images.githubusercontent.com/55714414/95394696-09c1a100-08cb-11eb-892e-fd923252e61a.png)
+
+
 
 Deliverable 5:
 ![dockerlab_deliverable5_moote](https://user-images.githubusercontent.com/55714414/95394698-09c1a100-08cb-11eb-9f9a-884250ad5887.png)
